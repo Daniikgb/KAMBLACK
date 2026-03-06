@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamblack | Remeras Básicas Premium</title>
+    <meta name="description"
+        content="Kamblack ofrece remeras básicas de alta calidad con estilo minimalista y moderno. Minimalist streetwear brand based in Paraguay.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;800&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="#"><img src="logo.jpg" alt="KAMBLACK Logo" class="brand-logo"></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#colecciones">Colecciones</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto" id="contact-link">Contacto</a></li>
+            </ul>
+            <div class="nav-icons">
+                <div class="cart-icon-wrapper">
+                    <a href="#" id="cart-toggle"><i class="fa-solid fa-cart-shopping"></i></a>
+                    <span id="cart-count">0</span>
+                </div>
+                <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Shopping Cart Drawer -->
+    <div id="cart-drawer" class="cart-drawer">
+        <div class="cart-header">
+            <h3>Tu Carrito</h3>
+            <button id="close-cart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <!-- Items will be injected here -->
+            <p class="empty-msg">Tu carrito está vacío.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">0 ₲</span>
+            </div>
+            <button id="checkout-btn" class="btn btn-primary full-width">Finalizar Pedido por WhatsApp</button>
+        </div>
+    </div>
+    <div id="cart-overlay" class="cart-overlay"></div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-image">
+            <img src="catalogo/Screenshot 2026-03-06 133040.png" alt="Kamblack Fashion Models">
+        </div>
+        <div class="hero-content">
+            <h1 class="reveal-text">KAMBLACK</h1>
+            <p class="fade-in">Remeras básicas premium</p>
+            <div class="hero-btns">
+                <a href="#productos" class="btn btn-primary">Comprar Ahora</a>
+                <a href="https://wa.me/595983858585" class="btn btn-secondary">WhatsApp Directo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections Grid -->
+    <section id="colecciones" class="collections section">
+        <div class="container">
+            <h2 class="section-title">Nuestras Colecciones</h2>
+            <div class="collections-grid">
+                <div class="collection-item">
+                    <img src="catalogo/Screenshot 2026-03-06 132729.png" alt="Oversize Basic">
+                    <div class="collection-overlay">
+                        <h3>Oversize Basic</h3>
+                        <a href="#productos" class="btn-link">Ver más</a>
+                    </div>
+                </div>
+                <div class="collection-item">
+                    <img src="catalogo/Screenshot 2026-03-06 132810.png" alt="Básicas Curve">
+                    <div class="collection-overlay">
+                        <h3>Básicas Curve</h3>
+                        <a href="#productos" class="btn-link">Ver más</a>
+                    </div>
+                </div>
+                <div class="collection-item">
+                    <img src="catalogo/Screenshot 2026-03-06 132816.png" alt="Long Curve">
+                    <div class="collection-overlay">
+                        <h3>Long Curve</h3>
+                        <a href="#productos" class="btn-link">Ver más</a>
+                    </div>
+                </div>
+                <div class="collection-item">
+                    <img src="catalogo/Screenshot 2026-03-06 132829.png" alt="Short masculino">
+                    <div class="collection-overlay">
+                        <h3>Short masculino</h3>
+                        <a href="#productos" class="btn-link">Ver más</a>
+                    </div>
+                </div>
+                <div class="collection-item">
+                    <img src="catalogo/Screenshot 2026-03-06 132835.png" alt="Sueter">
+                    <div class="collection-overlay">
+                        <h3>Sueter</h3>
+                        <a href="#productos" class="btn-link">Ver más</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Catalog -->
+    <section id="productos" class="featured-products section">
+        <div class="container">
+            <h2 class="section-title">Catálogo Completo</h2>
+            <div class="product-grid" id="product-list">
+                <!-- Product Card 1 -->
+                <div class="product-card" data-id="1" data-name="Black Oversize Premium" data-price="120000">
+                    <div class="product-img">
+                        <img src="catalogo/Screenshot 2026-03-06 132841.png" alt="Premium Black Oversize">
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Black Oversize Premium</h3>
+                        <p class="price">120.000 ₲</p>
+                    </div>
+                </div>
+                <!-- Product Card 2 -->
+                <div class="product-card" data-id="2" data-name="White Curve Edition" data-price="110000">
+                    <div class="product-img">
+                        <img src="catalogo/Screenshot 2026-03-06 132900.png" alt="White Curve Edition">
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h3>White Curve Edition</h3>
+                        <p class="price">110.000 ₲</p>
+                    </div>
+                </div>
+                <!-- Product Card 3 -->
+                <div class="product-card" data-id="3" data-name="Charcoal Sueter" data-price="180000">
+                    <div class="product-img">
+                        <img src="catalogo/Screenshot 2026-03-06 132908.png" alt="Charcoal Sueter">
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Charcoal Sueter</h3>
+                        <p class="price">180.000 ₲</p>
+                    </div>
+                </div>
+                <!-- Product Card 4 -->
+                <div class="product-card" data-id="4" data-name="Olive Long Curve" data-price="115000">
+                    <div class="product-img">
+                        <img src="catalogo/Screenshot 2026-03-06 132923.png" alt="Olive Long Curve">
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Olive Long Curve</h3>
+                        <p class="price">115.000 ₲</p>
+                    </div>
+                </div>
+                <!-- Product Card 5 -->
+                <div class="product-card" data-id="5" data-name="Brown Basic Oversize" data-price="120000">
+                    <div class="product-img">
+                        <img src="catalogo/Screenshot 2026-03-06 132853.png" alt="Brown Basic Oversize">
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Brown Basic Oversize</h3>
+                        <p class="price">120.000 ₲</p>
+                    </div>
+                </div>
+                <!-- Product Card 6 -->
+                <div class="product-card" data-id="6" data-name="Red Slim Curve" data-price="110000">
+                    <div class="product-img">
+                        <img src="catalogo/Screenshot 2026-03-06 132929.png" alt="Red Slim Curve">
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Red Slim Curve</h3>
+                        <p class="price">110.000 ₲</p>
+                    </div>
+                </div>
+                <!-- Product Card 7 -->
+                <div class="product-card" data-id="7" data-name="Básica Negra Logo" data-price="100000">
+                    <div class="product-img">
+                        <img src="catalogo/Screenshot 2026-03-06 132949.png" alt="Básica Negra Logo">
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Básica Negra Logo</h3>
+                        <p class="price">100.000 ₲</p>
+                    </div>
+                </div>
+                <!-- Product Card 8 -->
+                <div class="product-card" data-id="8" data-name="Pack de 3 Básicas" data-price="250000">
+                    <div class="product-img">
+                        <img src="catalogo/Screenshot 2026-03-06 133100.png" alt="Pack 3 Básicas">
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Pack de 3 Básicas</h3>
+                        <p class="price">250.000 ₲</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Brand Story -->
+    <section id="nosotros" class="brand-story section">
+        <div class="container text-center">
+            <h2 class="section-title">Elegancia en lo Simple</h2>
+            <p class="story-text">Kamblack ofrece remeras básicas de alta calidad con estilo minimalista y moderno. Nos
+                enfocamos en la durabilidad, el calce perfecto y la sofisticación de lo esencial.</p>
+        </div>
+    </section>
+
+    <!-- Store Location -->
+    <section class="location section">
+        <div class="container flex-container">
+            <div class="location-info">
+                <h2>Encontranos</h2>
+                <p>Mariscal Lopez c/ Jose Viñuales</p>
+                <p>Fernando de la Mora, Paraguay.</p>
+                <p>Nuestra tienda física refleja la simplicidad de nuestros diseños.</p>
+            </div>
+            <div class="location-map">
+                <!-- Placeholder for map or aesthetic image -->
+                <img src="catalogo/Screenshot 2026-03-06 133134.png" alt="Store Front">
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Shopping CTA -->
+    <section class="whatsapp-cta">
+        <div class="container text-center">
+            <h2>Hacé tu pedido directo</h2>
+            <p>Atención personalizada vía WhatsApp para compras rápidas y seguras.</p>
+            <a href="https://wa.me/595983858585" class="btn btn-primary big-btn">Pedir ahora <i
+                    class="fa-brands fa-whatsapp"></i></a>
+        </div>
+    </section>
+
+    <!-- Instagram Placeholder -->
+    <section class="instagram-feed section">
+        <div class="container">
+            <h2 class="section-title"><a href="https://www.instagram.com/kamblackstore/"
+                    target="_blank">@kamblackstore</a></h2>
+            <div class="insta-grid">
+                <div class="insta-item"><img src="catalogo/Screenshot 2026-03-06 132949.png" alt="Insta 1"></div>
+                <div class="insta-item"><img src="catalogo/Screenshot 2026-03-06 133029.png" alt="Insta 2"></div>
+                <div class="insta-item"><img src="catalogo/Screenshot 2026-03-06 133100.png" alt="Insta 3"></div>
+                <div class="insta-item"><img src="catalogo/Screenshot 2026-03-06 133153.png" alt="Insta 4"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shipping Info -->
+    <section class="shipping-info">
+        <div class="container grid-3">
+            <div class="info-card">
+                <i class="fa-solid fa-truck-fast"></i>
+                <h3>Envíos</h3>
+                <p>Encomienda y Delivery en todo el país.</p>
+            </div>
+            <div class="info-card">
+                <i class="fa-solid fa-store"></i>
+                <h3>Pickup</h3>
+                <p>Retiro en tienda - Fernando de la Mora.</p>
+            </div>
+            <div class="info-card">
+                <i class="fa-solid fa-shield-check"></i>
+                <h3>Calidad</h3>
+                <p>Garantía de satisfacción Kamblack.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h2>KAMBLACK</h2>
+                <p>Minimalist Streetwear</p>
+            </div>
+            <div class="footer-links">
+                <h4>Contacto</h4>
+                <p><i class="fa-brands fa-whatsapp"></i> +595 983 858585</p>
+                <p><i class="fa-brands fa-instagram"></i> <a href="https://www.instagram.com/kamblackstore/"
+                        target="_blank">@kamblackstore</a></p>
+            </div>
+            <div class="footer-hours">
+                <h4>Horarios</h4>
+                <p>Lun - Sáb: 10:00 - 18:00 hs</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Contact Modal -->
+    <div id="contact-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3>Conéctate con Kamblack</h3>
+            <div class="contact-options">
+                <a href="https://wa.me/595983858585" target="_blank" class="contact-btn whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                </a>
+                <a href="https://www.instagram.com/kamblackstore/" target="_blank" class="contact-btn instagram">
+                    <i class="fa-brands fa-instagram"></i> Instagram
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/595983858585" class="floating-whatsapp" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Demo Indicator banner -->
+    <div class="demo-banner">
+        <span>SITIO DEMO DE MUESTRA - NO REAL</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
